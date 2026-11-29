@@ -593,6 +593,7 @@ lemma mem_S_pullback_iff (T : Finset (Fin M × Fin M × Fin M)) (ω : Fin 3 × �
       (p.1, p.2) ∈ pullbackSet T ω ∧ (p.1 + d, p.2) ∈ pullbackSet T ω ∧
         (p.1, p.2 + d) ∈ pullbackSet T ω := by
     simp [S, Green19.IsCorner]
+    intro _
     rfl
   rw [hS]
   simp only [pullbackSet, Finset.mem_filter, Finset.mem_univ, true_and, ha1, ha2]
@@ -5535,6 +5536,7 @@ lemma validExponent_four : ValidExponent 4 := by
       have hmem : (x, y) ∈ S d.1 A ↔
           (x, y) ∈ A ∧ (x + d.1, y) ∈ A ∧ (x, y + d.1) ∈ A := by
         simp [S, Green19.IsCorner]
+        intro _
         rfl
       simp only [hmem]
       dsimp only [f]
